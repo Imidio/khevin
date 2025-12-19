@@ -1,15 +1,13 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Login from "./pages/login.jsx";
-import Surprise from "./pages/Surpresa.jsx";
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/surpresa" element={<Surprise />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
