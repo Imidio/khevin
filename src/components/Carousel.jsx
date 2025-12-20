@@ -1,10 +1,15 @@
 import { useState } from "react";
 
 const images = [
-  "/images/foto1.jpg",
-  "/images/foto2.jpg",
-  "/images/foto3.jpg"
+  "/khevin/images/1.jpg",
+  "/khevin/images/2.jpg",
+  "/khevin/images/3.jpg",
+  "/khevin/images/4.jpg",
+  "/khevin/images/5.jpg",
+  "/khevin/images/6.jpg",
+  "/khevin/images/7.jpg",
 ];
+
 
 export default function Carousel() {
   const [index, setIndex] = useState(0);

@@ -8,7 +8,7 @@ export default function Surprise() {
       <Carousel />
 
       <audio controls autoPlay loop>
-        <source src="/audio/musica.mp3" type="audio/mpeg" />
+        <source src="/khevin/audio/1.mp3" type="audio/mpeg" />
       </audio>
 
       <p>
